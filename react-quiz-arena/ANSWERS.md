@@ -15,8 +15,8 @@ P5:  B, because when the click handler runs, React hasn't drawn the Next button 
 P6: B, because the status becomes finished, App stops rendering <Timer>, and React runs the effect's cleanup, which calls clearInterval.
 P7: B, because Strict Mode runs the effect twice in development. Without a cleanup, the first interval never stops, so two intervals tick and 2 seconds disappear per real second.
 P8:  B, because each call to useLocalStorage runs its own useState, so each component has separate state and the other one won't update right away.
-P9:
-P10:
+P9:  C, because each of the 3 key presses re-renders FinishScreen, and Leaderboard inside it re-sorts every time. Strict Mode renders twice in development, so 3 × 2 = 6 logs.
+P10: 
 
 ## Part C · Bug hunt
 For each bug: what you saw, why it happened, and how you fixed it.

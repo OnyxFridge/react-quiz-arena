@@ -1,4 +1,3 @@
-export const SECONDS_PER_QUESTION = 15
 
 export const initialState = {
   questions: [],
@@ -6,7 +5,7 @@ export const initialState = {
   index: 0,
   answer: null,
   points: 0,
-  secondsLeft: 0,
+   secondsLeft: state.questions.length * action.secondsPerQuestion,
 }
 
 export function quizReducer(state, action) {
