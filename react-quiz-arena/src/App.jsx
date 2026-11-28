@@ -1,6 +1,7 @@
 import { useReducer, useEffect } from 'react'
 import { quizReducer, initialState } from './quizReducer.js'
 import { SettingsContext } from './SettingsContext.js'
+import PlayerCard from './bughunt/PlayerCard.jsx'
 import Header from './components/Header.jsx'
 import Message from './components/Message.jsx'
 import StartScreen from './components/StartScreen.jsx'
@@ -10,6 +11,7 @@ import FinishScreen from './components/FinishScreen.jsx'
 import Timer from './components/Timer.jsx'
 import { useLocalStorage } from './useLocalStorage.js'
 
+<PlayerCard />    
 function App() {
 const [state, dispatch] = useReducer(quizReducer, initialState)
 const { questions, status, index, answer, points, secondsLeft } = state
